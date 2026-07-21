@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Java
+*.class
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
